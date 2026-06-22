@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car AI — Redesign Your Ride with AI</title>
+    <meta name="description" content="Car AI reimagines your car's exterior and interior with AI. Upload a photo and generate custom designs and transformation videos in seconds.">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --bg:#0A0B0D; --cyan:#19E3FF; --red:#FF5A32; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: radial-gradient(1200px 600px at 50% -10%, rgba(25,227,255,0.10), transparent),
+                        linear-gradient(135deg, #0A0B0D 0%, #111317 60%, #0A0B0D 100%);
+            color: #fff; line-height: 1.6; min-height: 100vh;
+        }
+        .wrap { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+        nav { display: flex; align-items: center; justify-content: space-between; padding: 24px 0; }
+        .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.2rem; }
+        .brand .dot { width: 28px; height: 28px; border-radius: 8px; background: linear-gradient(135deg, var(--red), #FF2D55); display:flex; align-items:center; justify-content:center; }
+        nav a { color: rgba(255,255,255,0.7); text-decoration: none; margin-left: 22px; font-size: 0.95rem; }
+        nav a:hover { color: #fff; }
+
+        .hero { text-align: center; padding: 70px 0 50px; }
+        .hero h1 {
+            font-size: 3.4rem; font-weight: 800; letter-spacing: -1px; line-height: 1.05; margin-bottom: 18px;
+            background: linear-gradient(135deg, #fff 30%, var(--cyan)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+        }
+        .hero p { color: rgba(255,255,255,0.75); font-size: 1.2rem; max-width: 640px; margin: 0 auto 32px; }
+        .cta { display: inline-block; padding: 16px 30px; border-radius: 16px; font-weight: 700; text-decoration: none; color: #fff;
+               background: linear-gradient(135deg, var(--red), #FF2D55); box-shadow: 0 14px 40px rgba(255,90,50,0.35); }
+        .cta:hover { transform: translateY(-2px); }
+        .muted { color: rgba(255,255,255,0.5); font-size: 0.9rem; margin-top: 14px; }
+
+        .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; padding: 30px 0 60px; }
+        .card { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: 18px; padding: 26px; }
+        .card .ic { font-size: 1.8rem; margin-bottom: 12px; }
+        .card h3 { font-size: 1.15rem; margin-bottom: 8px; }
+        .card p { color: rgba(255,255,255,0.7); font-size: 0.95rem; }
+
+        .strip { text-align: center; padding: 40px 0; border-top: 1px solid rgba(255,255,255,0.08); }
+        .strip h2 { font-size: 2rem; margin-bottom: 12px; }
+        .strip p { color: rgba(255,255,255,0.7); max-width: 600px; margin: 0 auto 24px; }
+
+        footer { text-align: center; padding: 36px 0 50px; border-top: 1px solid rgba(255,255,255,0.08); color: rgba(255,255,255,0.5); font-size: 0.9rem; }
+        footer a { color: var(--cyan); text-decoration: none; margin: 0 8px; }
+        footer a:hover { text-decoration: underline; }
+
+        @media (max-width: 720px) {
+            .hero h1 { font-size: 2.3rem; }
+            .features { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="wrap">
+        <nav>
+            <div class="brand"><span class="dot">⚡</span> Car AI</div>
+            <div>
+                <a href="#features">Features</a>
+                <a href="privacy-policy.html">Privacy</a>
+                <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms</a>
+            </div>
+        </nav>
+
+        <section class="hero">
+            <h1>Redesign your ride with AI</h1>
+            <p>Upload a photo of your car and let AI reimagine it — body kits, wraps, wheels, stance, custom interiors, and cinematic transformation videos. In seconds.</p>
+            <a class="cta" href="#" id="appstore">Download on the App Store</a>
+            <p class="muted">Credit-based · No account needed · iOS</p>
+        </section>
+
+        <section class="features" id="features">
+            <div class="card">
+                <div class="ic">🚗</div>
+                <h3>Exterior Transformations</h3>
+                <p>Widebody kits, stance, wraps, wheels and finishes — restyle the outside of any car.</p>
+            </div>
+            <div class="card">
+                <div class="ic">🪑</div>
+                <h3>Interior Makeovers</h3>
+                <p>Quilted leather, carbon trim, ambient lighting and bespoke cabins from a single photo.</p>
+            </div>
+            <div class="card">
+                <div class="ic">🎬</div>
+                <h3>AI Car Videos</h3>
+                <p>Turn your build into a cinematic transformation clip you can share anywhere.</p>
+            </div>
+        </section>
+
+        <section class="strip">
+            <h2>Your car, reimagined.</h2>
+            <p>Pick a style, choose a color and watch AI bring your dream build to life — then save and share it.</p>
+            <a class="cta" href="#">Get Car AI</a>
+        </section>
+    </div>
+
+    <footer>
+        <div class="wrap">
+            <p>&copy; 2026 Car AI. All rights reserved.</p>
+            <p style="margin-top:8px;">
+                <a href="privacy-policy.html">Privacy Policy</a> &bull;
+                <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of Use</a> &bull;
+                <a href="mailto:ciftlikcialperen@gmail.com">Contact</a>
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
